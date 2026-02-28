@@ -1,0 +1,163 @@
+package co.edu.cesde;
+
+//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
+// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+public class Main Person {
+long userId;
+string  code;
+
+    public string getDocumentNumber() {
+        return documentNumber;
+    }
+
+    public void setDocumentNumber(string documentNumber) {
+        this.documentNumber = documentNumber;
+    }
+
+    public long getUserId() {
+        return userId;
+    }
+
+    public void setUserId(long userId) {
+        this.userId = userId;
+    }
+
+    public string getCode() {
+        return code;
+    }
+
+    public void setCode(string code) {
+        this.code = code;
+    }
+
+    public string getLastName() {
+        return lastName;
+    }
+
+    public void setLastName(string lastName) {
+        this.lastName = lastName;
+    }
+
+    public String getFirstName() {
+        return FirstName;
+    }
+
+    public void setFirstName(String firstName) {
+        FirstName = firstName;
+    }
+
+    string documentNumber;
+String FirstName;
+string lastName
+
+        }
+
+
+
+    }
+}
+package co.edu.cesde.ga.app;
+
+import co.edu.cesde.ga.models.Person;
+
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("Hello world!");
+
+        Person person = new Person();
+        Person person2 = new Person();
+        Person person3 = new Person();
+
+        person.setFirstName("John");
+        person.getFirstName();
+
+        person2.setFirstName("Juan");
+        person2.getFirstName();
+
+        person3.setFirstName("Erice");
+        person3.getFirstName();
+    }
+}
+package com.demo.domain;
+
+import jakarta.persistence.*;
+        import lombok.Data;
+
+@Data
+@Entity
+@Table(name = "customers")
+public class Customer {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
+    private String firstName;
+    private String lastName;
+    private String email;
+    private String status;
+
+    public Customer() {
+    }
+
+    public Customer(Long id, String firstName, String lastName, String email, String status) {
+        this.id = id;
+        this.firstName = firstName;
+        this.lastName = lastName;
+        this.email = email;
+        this.status = status;
+    }
+} @Override
+public String toString() {
+    return "Cliente: " + this.firstName + " | Email: " + this.email;
+}
+}
+
+package co.edu.cesde.up.models;
+
+public class Teacher extends Person {
+
+    public Teacher() {
+        super();
+    }
+
+    public Teacher(Long userId, String code, String documentNumber, String firstName, String lastName, String status) {
+        super(userId, code, documentNumber, firstName, lastName, status);
+    }
+
+    @Override
+    public String toString() {
+        return "Teacher{" + super.toString() + "}";
+    }
+}
+package co.edu.cesde.ga.models;
+
+public class Student extends Person {
+
+    private String birthDate;
+
+    public Student() {
+        super();
+    }
+
+    public Student(Long userId, String code, String documentNumber, String firstName, String lastName, String birthDate) {
+        super(userId, code, documentNumber, firstName, lastName);
+        this.birthDate = birthDate;
+    }
+}<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>co.edu.cesde</groupId>
+    <artifactId>semana42026</artifactId>
+    <version>1.0-SNAPSHOT</version>
+
+    <properties>
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+</project>
